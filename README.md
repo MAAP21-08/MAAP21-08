@@ -32,7 +32,7 @@ My academic and technical work focuses on two converging fronts:
 
 ## Academic Profile — UCV Electrical Engineering
 
-The **UCV Electrical Engineering curriculum** progresses across three stages aligned with electronics research and AI-driven optimization:
+The **UCV Electrical Engineering** program is a **5-year undergraduate degree** structured around semesters of **18 consecutive weeks of classes**. The curriculum progresses across three stages aligned with electronics research and AI-driven optimization:
 
 1. **Foundational Cycle:** Analytical, physical, spatial, and computational foundations—calculus, linear algebra, vector analysis, classical mechanics, electromagnetism, experimental physics, chemistry, and structured programming.
 2. **Common Electrical Engineering Core:** Electrical networks, complex variables and operational calculus, linear systems analysis, probability, numerical calculus, electromagnetic theory, electronics, digital logic and systems, control systems, communications, energy conversion, power systems, and engineering labs.
